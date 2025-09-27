@@ -1,0 +1,107 @@
+/* С прошлого раза: */
+
+h1 {
+    text-shadow: 3px 4px 25px rgb(0, 0, 0);
+}
+
+h2 {
+    text-align: center;
+}
+
+h3 {
+    text-align: center;
+    padding-top: 10px;
+}
+
+
+p {
+    text-shadow: 3px 4px 4px rgb(255, 255, 255);
+}
+
+span {
+    color:rgb(82, 82, 82);
+    font-style: italic;
+}
+
+article {
+    width: 75%;
+    margin-left: 12.5%;
+    padding-left: 10px;
+    padding-bottom: 10px;
+}
+
+.large-text {
+    text-align: center;
+}
+
+.real_m, .man_un, .bavariya {
+    border-radius: 10px;
+    border: 2px solid black;
+    margin-top: 7px;
+}
+
+ol {
+    padding-left: 15%;
+}
+
+.list {
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 550px;
+    margin-left: 33%;
+    margin-top: 14px;
+}
+
+caption {
+    padding-bottom: 10px;
+    font-size: 30px;
+}
+
+table {
+  border-radius: 15px;
+  text-shadow: 3px 4px 25px rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+}
+
+.table {
+  background-repeat: no-repeat;
+  background-size: 100%, 100%;
+  border-radius: 15px;
+  padding-bottom: 20px;
+  
+}
+
+a {
+    color: azure;
+    text-decoration: none;
+}
+
+
+/* По заданию: */
+
+h1, h2, h3 {
+    color: blueviolet;
+    font-family: 'Monotype Corsiva';
+}
+
+.ul-first {
+    color: red;
+    font-family: 'Times New Roman';
+    font-size: 18pt;
+}
+
+.ul-second {
+    color: rgb(243, 243, 14);
+    font-family: 'Times New Roman';
+    font-size: 20pt;
+}
+
+.ul-third {
+    color: rgb(0, 255, 0);
+    font-family: 'Times New Roman';
+    font-size: 22pt;
+}
+
+table td {
+    color: rgb(97, 153, 0);
+}

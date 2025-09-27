@@ -1,0 +1,50 @@
+div {
+    display: inline-block;
+    border: 7px solid red;
+    text-align: center;
+    padding: 10px;
+    margin: 10px;
+    margin-top: 10px;
+}
+
+.div-1 {
+    border: 7px solid rgb(255, 0, 0);
+    border-right-color: rgb(155, 0, 0);
+    border-bottom-color: rgb(155, 0, 0);
+}
+
+.div-2 {
+    border: 7px dashed rgb(0, 255, 0);
+    border-style: dashed;
+}
+
+.div-3 {
+    border: 7px dotted rgb(0, 0, 255);
+    border-style: dotted;
+}
+
+.div-4 {
+    border: 7px double rgb(0, 255, 255);
+    border-style: double;
+}
+
+.div-5 {
+    border: 7px dashed rgb(255, 0, 0);
+    border-style: dashed;
+    border-right-color: rgb(155, 0, 0);
+    border-bottom-color: rgb(155, 0, 0);
+}
+
+.div-6 {
+    border: 7px dashed rgb(255, 0, 0);
+    border-style: dashed;
+    border-right-color: rgb(155, 0, 0);
+    border-bottom-color: rgb(155, 0, 0);
+}
+
+.div-7 {
+    border: 7px dashed rgb(255, 0, 0);
+    border-style: dashed;
+    border-right-color: rgb(155, 0, 0);
+    border-bottom-color: rgb(155, 0, 0);
+}

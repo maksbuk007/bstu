@@ -1,0 +1,62 @@
+* {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1 {
+    text-shadow: 3px 4px 25px rgb(0, 0, 0);
+}
+
+h2 {
+    text-align: center;
+}
+
+h3 {
+    text-align: center;
+    padding-top: 10px;
+}
+
+p {
+    text-shadow: 3px 4px 4px rgb(255, 255, 255);
+}
+
+span {
+    color:rgb(82, 82, 82);
+    font-style: italic;
+}
+
+article {
+    width: 75%;
+    margin-left: 12.5%;
+    padding-left: 10px;
+    padding-bottom: 10px;
+}
+
+.large-text {
+    text-align: center;
+}
+
+.real_m {
+    background-image: url("image/real_madrid2.jpg"); 
+    border-radius: 10px;
+    background-size: 25%;
+}
+
+.man_un {
+    background-image: url("image/man_un2.jpg");
+    border-radius: 10px;
+    background-size: 25%;
+}
+
+.bavariya {
+    background-image: url("image/bavariya2.jpg");
+    border-radius: 10px;
+    background-size: 25%;
+}
+
+ol {
+    padding-left: 40%;
+}
+
+caption {
+    padding-bottom: 10px;
+}

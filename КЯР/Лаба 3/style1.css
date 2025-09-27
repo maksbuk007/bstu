@@ -1,0 +1,80 @@
+@font-face {
+    font-family: 'Caveat';
+    src: url('fonts/Caveat.woff') format('woff'),
+    url('fonts/Caveat.svg') format('svg');
+}
+
+@font-face {
+    font-family: 'Comfortaa';
+    src: url('fonts/Comfortaa.woff') format('woff'),
+    url('fonts/Comfortaa.svg') format('svg');
+}
+
+@font-face {
+    font-family: 'Exo2';
+    src: url('fonts/Exo2.woff') format('woff'),
+    url('fonts/Exo2.svg') format('svg');
+}
+
+h1 {
+    font-family: 'Caveat';
+    text-align: center;
+    font-weight: bold;
+    text-shadow: -3px 2px 20px black ;
+    margin-bottom: 0px;
+}
+
+h1::first-letter {
+    font-size: 45px;
+}
+
+h2 {
+    font-family: 'Exo2';
+    margin-bottom: 1.2em;
+    margin-top: 0.2rem;
+    text-indent: 25px;
+    text-align: left;
+}
+
+.other-news {
+    margin-bottom: 0;
+}
+
+p {
+    font-family: 'Comfortaa';
+    text-indent: 25px;
+    text-align: justify;
+    line-height: 200%;
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+p::first-letter {
+
+    font-weight: bold;
+    font-size: 45px;
+    color: white;
+    background-color: hsla(275, 100%, 10%, 1);
+}
+
+
+.p-last::first-line {
+    color: red;
+}
+
+ol {
+    list-style-type: upper-roman;
+    font-family: 'Comfortaa';
+    font-size: 20px;
+    margin-top: 0;
+}
+
+li::marker {
+    color:blue;
+}
+
+li {
+    color: black;
+    padding-bottom: 20px;
+}
